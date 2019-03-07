@@ -1,0 +1,1 @@
+Bienvenidos a la aplicación demo del uso de Componentes Android desarrollada
